@@ -34,6 +34,8 @@ This page provides access to Hyperliquid's historical data, available via S3 buc
 
 [**Femtos**](https://femtos.xyz) - Indexed Hyperliquid, HyperEVM and Elysium data via REST and WebSocket, including trades, candles, liquidations, positions, transfers and DEX activity. Free tier available. [Docs](https://femtos.xyz/agents.md?utm_source=chatgpt.com).
 
+[**SQD Portal**](https://sqd.dev/learn/hyperliquid-perps-data/#historical-fills) - HTTP stream for historical HyperCore fills by block range, with wallet and market filters. The guide includes a runnable request, a comparison with Hyperliquid's native fills API, and downloadable results.
+
 **Downloading via S3**:
 
 * Data is stored in S3 buckets and requires the AWS CLI.
