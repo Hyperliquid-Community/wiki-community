@@ -34,6 +34,10 @@ This page provides access to Hyperliquid's historical data, available via S3 buc
 
 [**Femtos**](https://femtos.xyz) - Indexed Hyperliquid, HyperEVM and Elysium data via REST and WebSocket, including trades, candles, liquidations, positions, transfers and DEX activity. Free tier available. [Docs](https://femtos.xyz/agents.md?utm_source=chatgpt.com).
 
+[**0xArchive**](https://0xarchive.io/resources/market-data-guides/hyperliquid-historical-data) - Hyperliquid L2 order books and trades since April 2023, funding and open interest since May 2023, L4 order-level data since March 2026 and liquidations since December 2025, over REST, WebSocket (live and replay) and Parquet exports.
+
+[**SQD Portal**](https://sqd.dev/learn/hyperliquid-perps-data/#historical-fills) - HTTP stream for historical HyperCore fills by block range, with wallet and market filters. The guide includes a runnable request, a comparison with Hyperliquid's native fills API, and downloadable results.
+
 **Downloading via S3**:
 
 * Data is stored in S3 buckets and requires the AWS CLI.
