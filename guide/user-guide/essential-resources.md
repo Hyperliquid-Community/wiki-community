@@ -49,6 +49,7 @@ Essential reading materials and resources to understand Hyperliquid's vision, te
 * [Hyperliquid Thesis: Building a Financial Aggregator](https://www.syncracy.io/writing/hyperliquid-thesis) - Syncracy Capital
 * [120B FDV potential analysis](https://x.com/a1research__/status/1930368431376719974) - Valuation framework and growth projections
 * [Building NASDAQ 2.0](https://x.com/0xBroze/status/1943700147025629292) - Comparison to traditional financial infrastructure
+* [Hyperliquid funding carry: 60 days on paper, net of costs](https://huginai.com/blog/hyperliquid-funding-carry-2026.html) - Huginai's paper test of a delta-neutral funding carry on HYPE, NEAR and LDO, with taker fees, 5 bps slippage per leg and a written kill rule
 
 **Market Position**
 
