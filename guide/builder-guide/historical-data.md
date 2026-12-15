@@ -38,6 +38,8 @@ This page provides access to Hyperliquid's historical data, available via S3 buc
 
 [**SQD Portal**](https://sqd.dev/learn/hyperliquid-perps-data/#historical-fills) - HTTP stream for historical HyperCore fills by block range, with wallet and market filters. The guide includes a runnable request, a comparison with Hyperliquid's native fills API, and downloadable results.
 
+[**TickFoundry**](https://tickfoundry.com/hyperliquid-historical-data) - Order books rebuilt from the chain's own order events: top of book and 25 levels a side on every block that changed them, plus every fill, for every perp, spot pair and HIP-3 market since 25 January 2025. Daily Parquet per coin or a REST API; paid plans, and a free account gets one sample day.
+
 **Downloading via S3**:
 
 * Data is stored in S3 buckets and requires the AWS CLI.
